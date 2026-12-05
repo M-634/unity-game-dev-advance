@@ -394,7 +394,7 @@
         "m_Expanded": true,
         "m_Position": {
             "serializedVersion": "2",
-            "x": -369.00018310546877,
+            "x": -369.00018310546875,
             "y": -201.5000457763672,
             "width": 207.99996948242188,
             "height": 302.0
@@ -474,8 +474,8 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -1048.5,
-            "y": 162.49998474121095,
-            "width": 207.99993896484376,
+            "y": 162.49998474121094,
+            "width": 207.99993896484375,
             "height": 313.5
         }
     },
@@ -514,10 +514,10 @@
     "m_Guid": {
         "m_GuidSerialized": "0fb8f969-f186-4148-a9ab-0cbe9521c99e"
     },
-    "m_Name": "Speed",
+    "m_Name": "Amplitude",
     "m_DefaultRefNameVersion": 1,
-    "m_RefNameGeneratedByDisplayName": "Speed",
-    "m_DefaultReferenceName": "_Speed",
+    "m_RefNameGeneratedByDisplayName": "Amplitude",
+    "m_DefaultReferenceName": "_Amplitude",
     "m_OverrideReferenceName": "",
     "m_GeneratePropertyBlock": true,
     "m_UseCustomSlotLabel": false,
@@ -529,7 +529,7 @@
     "m_Hidden": false,
     "m_PerRendererData": false,
     "m_customAttributes": [],
-    "m_Value": 0.0,
+    "m_Value": 0.2,
     "m_FloatType": 2,
     "m_RangeValues": {
         "x": 0.0,
@@ -732,7 +732,7 @@
     "m_Type": "UnityEditor.ShaderGraph.Vector1MaterialSlot",
     "m_ObjectId": "2467a7181d164333b04c2c4a285bf43c",
     "m_Id": 0,
-    "m_DisplayName": "Speed",
+    "m_DisplayName": "Amplitude",
     "m_SlotType": 1,
     "m_Hidden": false,
     "m_ShaderOutputName": "Out",
@@ -852,7 +852,7 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -840.0,
-            "y": 493.99993896484377,
+            "y": 493.99993896484375,
             "width": 208.0,
             "height": 302.0
         }
@@ -1542,8 +1542,8 @@
         "m_Position": {
             "serializedVersion": "2",
             "x": -1048.5,
-            "y": -212.99998474121095,
-            "width": 208.00006103515626,
+            "y": -212.99998474121094,
+            "width": 208.00006103515625,
             "height": 313.5
         }
     },
